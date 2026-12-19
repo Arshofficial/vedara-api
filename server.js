@@ -58,7 +58,7 @@ async function setStatus(ref, status) {
 }
 async function listBookings(fromIso, toIso) {
   if (!db) return mem.bookings.filter(b => addDays(b.start_date, b.days - 1) >= fromIso && b.start_date <= toIso);
-  const { rows } = await db.query(`select *, to_char(start_date,'YYYY-MM-DD') start_date from bookings where start_date <= $2 and start_date + (days - 1) >= $1 order by start_date`, [fromIso, toIso]);
+  const { rows } = await db.query(`select *, to_char(start_date,'YYYY-MM-DD') start_date from bookings where start_date <= $2 and start_date + (days - 1) >= $1 order by bookings.start_date`, [fromIso, toIso]);
   return rows;
 }
 async function savePayment(p) {
