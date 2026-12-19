@@ -1,0 +1,684 @@
+{
+ "updated": "2026-12-19",
+ "note": "Sample availability for the pitch. Replace with real bookings, or serve this shape from the booking API.",
+ "bookings": [
+  {
+   "date": "2026-12-20",
+   "space": "hall",
+   "slot": "morning",
+   "status": "hold"
+  },
+  {
+   "date": "2026-12-22",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2026-12-23",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2026-12-23",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2026-12-25",
+   "space": "estate",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2026-12-27",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2026-12-28",
+   "space": "hall",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-01-01",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-01-02",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-02",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-10",
+   "space": "estate",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-12",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-16",
+   "space": "puja",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-17",
+   "space": "lawns",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-19",
+   "space": "puja",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-22",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-23",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-23",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-24",
+   "space": "hall",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-01-30",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-01-31",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-03",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-05",
+   "space": "puja",
+   "slot": "morning",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-12",
+   "space": "puja",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-13",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-13",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-14",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-16",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-16",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-19",
+   "space": "puja",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-20",
+   "space": "hall",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-21",
+   "space": "estate",
+   "slot": "morning",
+   "status": "hold"
+  },
+  {
+   "date": "2027-02-23",
+   "space": "puja",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-26",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-02-27",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-03-06",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-03-06",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-03-13",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-03-13",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-03-20",
+   "space": "puja",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-03-28",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-04-03",
+   "space": "lawns",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-04-04",
+   "space": "puja",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-04-17",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-04-26",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-05-01",
+   "space": "puja",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-05-02",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-05-27",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-05-29",
+   "space": "puja",
+   "slot": "morning",
+   "status": "hold"
+  },
+  {
+   "date": "2027-06-14",
+   "space": "puja",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-06-18",
+   "space": "estate",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-06-19",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-06-19",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-06-20",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-06-26",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-06-26",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-07-02",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-07-09",
+   "space": "hall",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-07-16",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-06",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-08-07",
+   "space": "lawns",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-22",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-22",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-24",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-24",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-08-25",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-09-05",
+   "space": "lawns",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-09-18",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-09-18",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-09-25",
+   "space": "lawns",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-09-28",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "hold"
+  },
+  {
+   "date": "2027-10-01",
+   "space": "lawns",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-02",
+   "space": "puja",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-05",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-07",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-09",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-10",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-12",
+   "space": "puja",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-15",
+   "space": "estate",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-16",
+   "space": "puja",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-10-24",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-10-29",
+   "space": "lawns",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-11-06",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-06",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-07",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-11",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-13",
+   "space": "estate",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-15",
+   "space": "lawns",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-18",
+   "space": "estate",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-19",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-19",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-20",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-20",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-21",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-26",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-26",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-27",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-28",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-11-29",
+   "space": "hall",
+   "slot": "full",
+   "status": "hold"
+  },
+  {
+   "date": "2027-12-03",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-07",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-09",
+   "space": "hall",
+   "slot": "full",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-12",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-17",
+   "space": "puja",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-18",
+   "space": "estate",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-19",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-19",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-20",
+   "space": "puja",
+   "slot": "morning",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-23",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-25",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-26",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-31",
+   "space": "hall",
+   "slot": "evening",
+   "status": "booked"
+  },
+  {
+   "date": "2027-12-31",
+   "space": "hall",
+   "slot": "morning",
+   "status": "booked"
+  }
+ ]
+}

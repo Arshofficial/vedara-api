@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: vedara-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://aangan-estate.onrender.com
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: vedara-db
+          property: connectionString
+      # Add these in the dashboard when Razorpay is ready (never commit them):
+      # RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET
+databases:
+  - name: vedara-db
+    plan: free

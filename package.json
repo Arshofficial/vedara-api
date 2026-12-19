@@ -1,0 +1,10 @@
+{
+  "name": "vedara-api",
+  "version": "1.0.0",
+  "description": "Booking API for the Vedara Resort site: availability, requests with holds, Razorpay payments, admin",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "pg": "^8.12.0" }
+}
