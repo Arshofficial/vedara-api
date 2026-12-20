@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 const PORT = +process.env.PORT || 8080;
-const ORIGINS = (process.env.ALLOWED_ORIGINS || 'https://aangan-estate.onrender.com,http://127.0.0.1:8766,http://localhost:8766').split(',').map(s => s.trim());
+const ORIGINS = [...new Set(['https://aangan-estate.onrender.com', 'https://arshofficial.github.io', 'http://127.0.0.1:8766', 'http://localhost:8766', ...(process.env.ALLOWED_ORIGINS || '').split(',')].map(s => s.trim()).filter(Boolean))];
 const RZP_KEY = process.env.RAZORPAY_KEY_ID || '', RZP_SECRET = process.env.RAZORPAY_KEY_SECRET || '', RZP_WEBHOOK = process.env.RAZORPAY_WEBHOOK_SECRET || '';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 const SEED = process.env.SEED_SAMPLE !== '0';

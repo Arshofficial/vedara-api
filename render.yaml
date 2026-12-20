@@ -8,7 +8,7 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: ALLOWED_ORIGINS
-        value: https://aangan-estate.onrender.com
+        value: https://aangan-estate.onrender.com,https://arshofficial.github.io
       - key: ADMIN_TOKEN
         generateValue: true
       - key: DATABASE_URL
